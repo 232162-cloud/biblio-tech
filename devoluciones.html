@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIBLIO-TECH · Devoluciones</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand"><span class="mark">B</span> BIBLIO-TECH</div>
+    <nav class="nav-tabs">
+      <a href="index.html">Inicio</a>
+      <a href="prestamos.html">Préstamos</a>
+      <a href="devoluciones.html" class="active">Devoluciones</a>
+    </nav>
+    <span id="sesionActiva" style="font-size:0.8rem; opacity:0.85;"></span>
+  </div>
+
+  <main>
+    <div class="card wide">
+      <div class="row" style="align-items:flex-end;">
+        <div class="field" style="margin-bottom:0;">
+          <label for="codigoDevolucion">Escanee código del libro</label>
+          <input id="codigoDevolucion" type="text" value="978-3-16-148410-0">
+        </div>
+        <button id="btnProcesarDevolucion" class="btn-primary" style="margin-bottom:16px;">Procesar</button>
+      </div>
+
+      <table id="tablaDevolucion" style="margin-top:22px;">
+        <thead>
+          <tr><th>Libro escaneado</th><th>Lector responsable</th><th>Vencimiento</th><th>Retraso</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div id="alertaMora" class="alert hidden"></div>
+
+      <button id="btnRegistrarIngreso" class="btn-amber btn-block" style="margin-top:20px;" disabled>
+        💾 Registrar ingreso a almacén
+      </button>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

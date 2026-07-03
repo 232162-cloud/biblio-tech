@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIBLIO-TECH · Ingreso</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <div class="card narrow">
+      <div style="text-align:center; margin-bottom:22px;">
+        <div class="brand" style="justify-content:center;">
+          <span class="mark">B</span> BIBLIO-TECH
+        </div>
+      </div>
+
+      <form id="loginForm">
+        <div class="field">
+          <label for="usuario">Usuario / Correo</label>
+          <input id="usuario" type="text" value="jlloclli@unamba.edu.pe" required>
+        </div>
+        <div class="field">
+          <label for="clave">Contraseña</label>
+          <input id="clave" type="password" value="1234" required>
+        </div>
+        <div id="loginError" class="error-text">Usuario o contraseña incorrectos.</div>
+        <button type="submit" class="btn-primary btn-block" style="margin-top:6px;">Ingresar al sistema</button>
+      </form>
+
+      <div class="footnote">¿Olvidaste tu contraseña? <a href="#">Recupérala aquí</a></div>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

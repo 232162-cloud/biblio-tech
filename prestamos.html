@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIBLIO-TECH · Préstamos</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand"><span class="mark">B</span> BIBLIO-TECH</div>
+    <nav class="nav-tabs">
+      <a href="index.html">Inicio</a>
+      <a href="prestamos.html" class="active">Préstamos</a>
+      <a href="devoluciones.html">Devoluciones</a>
+    </nav>
+    <span id="sesionActiva" style="font-size:0.8rem; opacity:0.85;"></span>
+  </div>
+
+  <main>
+    <div class="card wide">
+      <div class="section-title">1. Identificación del lector</div>
+      <div class="row">
+        <div class="field">
+          <label for="dniLector">DNI del lector</label>
+          <input id="dniLector" type="text" value="72459182">
+        </div>
+        <div style="align-self:flex-end; margin-bottom:16px;">
+          <button id="btnValidarLector" class="btn-ghost">Validar</button>
+        </div>
+      </div>
+      <div id="resultadoLector"></div>
+
+      <div class="section-title">2. Datos del libro</div>
+      <div class="row">
+        <div class="field">
+          <label for="isbnLibro">Código ISBN</label>
+          <input id="isbnLibro" type="text" value="978-3-16-148410-0">
+        </div>
+        <div style="align-self:flex-end; margin-bottom:16px;">
+          <button id="btnBuscarLibro" class="btn-ghost">Buscar</button>
+        </div>
+      </div>
+      <div id="resultadoLibro"></div>
+
+      <div class="section-title">3. Condiciones</div>
+      <div class="field">
+        <label>Plazo</label>
+        <label style="display:inline-flex; align-items:center; gap:6px; font-weight:500; text-transform:none; margin-right:16px;">
+          <input type="radio" name="plazo" value="7" checked style="width:auto;"> 7 días
+        </label>
+        <label style="display:inline-flex; align-items:center; gap:6px; font-weight:500; text-transform:none;">
+          <input type="radio" name="plazo" value="14" style="width:auto;"> 14 días
+        </label>
+      </div>
+
+      <button id="btnEmitirPrestamo" class="btn-primary btn-block" disabled>✓ Emitir nuevo préstamo</button>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/lector.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
